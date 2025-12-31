@@ -1,0 +1,62 @@
+# EduHub Connect - Project Documentation
+
+## 1. Project Overview
+EduHub Connect is a collaborative educational platform designed for students and developers to connect, share projects, and collaborate on code. It combines social networking features with a functional code collaboration environment.
+
+## 2. Technology Stack
+- **Frontend**: React, TypeScript, Vite, Tailwind CSS, Shadcn UI, Framer Motion, Wouter (routing), TanStack Query.
+- **Backend**: Node.js, Express.
+- **Database**: SQLite (via Drizzle ORM).
+- **Authentication**: Passport.js (session-based).
+
+## 3. Key Features
+
+### A. Authentication & User Management
+- User registration and login.
+- Secure password hashing.
+- Session management.
+- **Delete Account**: Users can permanently delete their account and data via the Profile settings.
+
+### B. Social Networking (Feed & Profile)
+- **Personalized Feed**: Users see posts only from people they follow (and their own).
+- **Posting**: Users can create text and image posts.
+- **Interactions**: Like/React to posts, Comment on posts.
+- **Profile**:
+  - Customizable avatar, bio, location, and social links (GitHub, LinkedIn, Instagram).
+  - **Skill Matrix**: Users can add and showcase their skills with scores.
+  - **Follow System**: Follow/Unfollow users. View followers and following lists.
+  - **Gamification**: Points system for activities (posting, commenting, etc.).
+
+### C. CodeHub (Collaboration Workspace)
+- **Project Management**: Create, edit, and delete coding projects.
+- **Code Editor**: Integrated code editor for various languages (JS, Python, etc.).
+- **Collaboration**:
+  - Invite other users to collaborate on projects.
+  - Accept/Decline collaboration invitations.
+  - "Collaborated" tab to view shared projects.
+- **Forking**: Fork existing public projects to your own workspace.
+- **Public/Private**: Toggle project visibility.
+
+### D. Notifications
+- Real-time-like notifications for:
+  - New followers.
+  - Post interactions.
+  - Collaboration invitations (with direct Accept/Decline actions).
+
+## 4. Database Schema
+- **Users**: Stores user profile, auth data, points, badges.
+- **Posts**: User content with images.
+- **Comments**: Comments on posts.
+- **PostReactions**: Likes and other reactions.
+- **Stories**: Ephemeral content (24h expiry).
+- **Projects**: Code projects with metadata and content.
+- **ProjectCollaborators**: Manages access rights and invite status.
+- **Skills**: User skills and scores.
+- **Follows**: Social graph connections.
+- **Notifications**: User alerts.
+
+## 5. Recent Updates
+- **Project Deletion**: Added ability to delete projects from the CodeHub.
+- **Account Deletion**: Added option in settings to delete user account.
+- **Feed Filtering**: Updated feed logic to strictly show content from followed users.
+- **Collaboration Flow**: Implemented full invite/accept workflow for projects.
